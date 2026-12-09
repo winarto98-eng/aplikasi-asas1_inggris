@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Latihan Soal ASAS 1 - Bahasa Inggris Kelas 1</title>
+<style>
+  :root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --secondary: #06b6d4;
+    --accent: #f59e0b;
+    --success: #10b981;
+    --success-bg: #d1fae5;
+    --danger: #ef4444;
+    --danger-bg: #fee2e2;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  body {
+    background: linear-gradient(135deg, #e0f2fe 0%, #fef9c3 52%, #fce7f3 100%);
+    min-height: 100vh;
+    color: var(--text);
+    padding-bottom: 94px;
+  }
+  .container { max-width: 850px; margin: 0 auto; padding: 14px; }
+
+  /* Hero Card */
+  .hero-card {
+    background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 50%, #06b6d4 100%);
+    color: #fff;
+    border-radius: 22px;
+    padding: 24px 18px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(29, 78, 216, 0.25);
+    margin-bottom: 18px;
+    border: 3px solid #fff;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: #fde047;
+    color: #1e3a8a;
+    font-weight: 800;
+    font-size: 0.78rem;
+    padding: 4px 14px;
+    border-radius: 999px;
+    letter-spacing: 0.8px;
+    margin-bottom: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  }
+  .hero-title { font-size: 1.42rem; font-weight: 900; line-height: 1.25; letter-spacing: 0.5px; text-shadow: 0 2px 4px rgba(0,0,0,0.2); }
+  .hero-sub { font-size: 1.05rem; font-weight: 800; margin-top: 8px; color: #fef08a; }
+  .hero-year { font-size: 0.9rem; margin-top: 4px; opacity: 0.95; font-weight: 600; }
+
+  /* Card */
+  .card {
+    background: var(--card);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+    border: 2px solid #bae6fd;
+    margin-bottom: 16px;
+  }
+
+  /* Login Form */
+  .form-group { margin-bottom: 16px; }
+  .form-label { display: block; font-weight: 700; margin-bottom: 6px; color: #334155; font-size: 0.98rem; }
+  .form-input {
+    width: 100%;
+    padding: 13px 16px;
+    border: 2px solid #cbd5e1;
+    border-radius: 14px;
+    font-size: 1rem;
+    transition: all 0.2s;
+    background: #f8fafc;
+  }
+  .form-input:focus { outline: none; border-color: var(--primary); background: #fff; box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.16); }
+  .info-pills { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 16px 0; }
+  .pill { background: #eff6ff; border: 1.5px solid #93c5fd; color: #1d4ed8; padding: 6px 12px; border-radius: 12px; font-size: 0.85rem; font-weight: 700; }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    border: none; border-radius: 14px; padding: 13px 18px;
+    font-size: 0.98rem; font-weight: 800; cursor: pointer;
+    transition: transform 0.12s, box-shadow 0.12s, background 0.2s;
+    user-select: none;
+  }
+  .btn:active { transform: scale(0.97); }
+  .btn-primary { background: linear-gradient(135deg, #2563eb, #0284c7); color: #fff; box-shadow: 0 4px 12px rgba(37,99,235,0.3); width: 100%; font-size: 1.06rem; }
+  .btn-success { background: linear-gradient(135deg, #059669, #10b981); color: #fff; box-shadow: 0 4px 12px rgba(16,185,129,0.3); }
+  .btn-warning { background: linear-gradient(135deg, #f59e0b, #ea580c); color: #fff; box-shadow: 0 4px 12px rgba(245,158,11,0.3); }
+  .btn-danger { background: linear-gradient(135deg, #dc2626, #ef4444); color: #fff; box-shadow: 0 4px 12px rgba(239,68,68,0.3); }
+  .btn-outline { background: #fff; color: #334155; border: 2px solid #cbd5e1; }
+  .btn-sm { padding: 8px 13px; font-size: 0.86rem; border-radius: 10px; }
+
+  /* Sticky Top Bar */
+  .top-bar {
+    position: sticky; top: 8px; z-index: 40;
+    background: rgba(255,255,255,0.96); backdrop-filter: blur(8px);
+    border-radius: 16px; padding: 10px 14px;
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08); border: 2px solid #bae6fd;
+    margin-bottom: 14px;
+  }
+  .timer-box {
+    background: #eff6ff; color: #1d4ed8; border: 2px solid #93c5fd;
+    padding: 6px 12px; border-radius: 12px; font-weight: 900; font-size: 0.96rem;
+    display: flex; align-items: center; gap: 5px; font-variant-numeric: tabular-nums;
+  }
+  .timer-box.urgent { background: #fee2e2; color: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 50% { opacity: 0.7; } }
+
+  /* Question Meta */
+  .q-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; padding-bottom: 10px; border-bottom: 2px dashed #e2e8f0; }
+  .q-num-badge { background: #2563eb; color: #fff; font-weight: 800; padding: 5px 14px; border-radius: 999px; font-size: 0.94rem; }
+  .q-type-badge { background: #fef3c7; color: #b45309; font-weight: 700; padding: 4px 12px; border-radius: 999px; font-size: 0.82rem; border: 1px solid #fcd34d; }
+  .q-cog-badge { background: #fce7f3; color: #be185d; font-weight: 800; padding: 4px 10px; border-radius: 999px; font-size: 0.8rem; }
+
+  /* Stimulus & Dialogue Box */
+  .stimulus-box {
+    background: #f0f9ff; border: 2px solid #7dd3fc; border-radius: 16px;
+    padding: 12px; margin-bottom: 14px; text-align: center;
+  }
+  .stimulus-caption { font-size: 0.84rem; color: #0369a1; font-weight: 700; margin-top: 6px; }
+  .dialog-box {
+    background: #fefce8; border-left: 5px solid #eab308; border-radius: 12px;
+    padding: 12px 14px; margin-bottom: 14px; font-size: 0.96rem; line-height: 1.65; color: #713f12;
+  }
+  .jumbled-box {
+    background: #fdf2f8; border: 2px dashed #ec4899; border-radius: 12px;
+    padding: 10px 14px; margin-bottom: 12px; font-weight: 800; color: #9d174d;
+    text-align: center; letter-spacing: 0.8px; font-size: 1.05rem;
+  }
+
+  .q-text { font-size: 1.05rem; line-height: 1.68; color: #0f172a; font-weight: 600; margin-bottom: 14px; }
+
+  /* Options PG */
+  .options-list { display: flex; flex-direction: column; gap: 10px; }
+  .option-item {
+    display: flex; align-items: center; gap: 12px;
+    padding: 12px 15px; border: 2px solid #cbd5e1; border-radius: 15px;
+    background: #fff; cursor: pointer; transition: all 0.15s;
+  }
+  .option-item:hover { border-color: #2563eb; background: #eff6ff; }
+  .option-item.selected { border-color: #2563eb; background: #dbeafe; box-shadow: 0 3px 10px rgba(37,99,235,0.12); }
+  .option-item.correct-opt { border-color: #10b981 !important; background: #d1fae5 !important; }
+  .option-item.wrong-opt { border-color: #ef4444 !important; background: #fee2e2 !important; }
+  .opt-marker {
+    min-width: 34px; height: 34px; border-radius: 10px;
+    background: #f1f5f9; color: #334155; font-weight: 800;
+    display: flex; align-items: center; justify-content: center; font-size: 0.98rem;
+    border: 1.5px solid #cbd5e1;
+  }
+  .option-item.selected .opt-marker { background: #2563eb; color: #fff; border-color: #2563eb; }
+  .opt-label-text { font-size: 0.98rem; line-height: 1.5; font-weight: 600; flex: 1; }
+
+  /* Text Inputs for Isian / Uraian */
+  .input-boxes-wrap { display: flex; flex-direction: column; gap: 12px; }
+  .sub-input-group { background: #f8fafc; padding: 12px; border-radius: 14px; border: 1.5px solid #cbd5e1; }
+  .sub-input-label { font-size: 0.92rem; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; display: block; }
+  .answer-input, .answer-textarea {
+    width: 100%; padding: 11px 14px; border: 2px solid #94a3b8; border-radius: 12px;
+    font-size: 1rem; font-weight: 600; background: #fff;
+  }
+  .answer-textarea { min-height: 76px; resize: vertical; line-height: 1.5; }
+  .answer-input:focus, .answer-textarea:focus { outline: none; border-color: #2563eb; box-shadow: 0 0 0 3px rgba(37,99,235,0.18); }
+
+  /* Feedback Box */
+  .feedback-box {
+    margin-top: 16px; border-radius: 16px; padding: 15px 16px;
+    border-width: 2.5px; border-style: solid; animation: fadeIn 0.25s ease;
+  }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+  .feedback-correct { background: var(--success-bg); border-color: var(--success); color: #065f46; }
+  .feedback-wrong { background: var(--danger-bg); border-color: var(--danger); color: #991b1b; }
+  .feedback-title { font-size: 1.1rem; font-weight: 900; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+  .feedback-exp { font-size: 0.96rem; line-height: 1.62; color: #1e293b; background: rgba(255,255,255,0.92); padding: 11px 13px; border-radius: 10px; margin-top: 6px; }
+
+  /* Bottom Navigation */
+  .bottom-nav {
+    position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+    background: #ffffff; border-top: 2px solid #e2e8f0;
+    padding: 10px 14px; box-shadow: 0 -4px 16px rgba(0,0,0,0.08);
+  }
+  .bottom-nav-inner { max-width: 850px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+
+  /* Map Grid */
+  .map-grid {
+    display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-top: 10px;
+  }
+  @media (max-width: 520px) { .map-grid { grid-template-columns: repeat(5, 1fr); } }
+  .map-btn {
+    aspect-ratio: 1; border-radius: 10px; border: 2px solid #cbd5e1;
+    background: #fff; font-weight: 800; font-size: 0.88rem; cursor: pointer;
+    display: flex; align-items: center; justify-content: center; color: #334155;
+  }
+  .map-btn.active { border-color: #2563eb; box-shadow: 0 0 0 3px rgba(37,99,235,0.25); }
+  .map-btn.answered-correct { background: #10b981; color: #fff; border-color: #059669; }
+  .map-btn.answered-wrong { background: #ef4444; color: #fff; border-color: #dc2626; }
+
+  /* Modal */
+  .modal-backdrop {
+    position: fixed; inset: 0; background: rgba(15, 23, 42, 0.65);
+    display: none; align-items: center; justify-content: center; z-index: 100; padding: 16px;
+  }
+  .modal-backdrop.show { display: flex; }
+  .modal-box {
+    background: #fff; border-radius: 22px; max-width: 420px; width: 100%;
+    padding: 24px 20px; text-align: center; box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    border: 3px solid #bae6fd;
+  }
+  .modal-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 20px; }
+
+  /* Result Screen */
+  .score-circle {
+    width: 142px; height: 142px; border-radius: 50%;
+    background: linear-gradient(135deg, #2563eb, #06b6d4);
+    color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    margin: 14px auto; border: 6px solid #fde047; box-shadow: 0 10px 25px rgba(37,99,235,0.3);
+  }
+  .score-val { font-size: 2.5rem; font-weight: 900; line-height: 1; }
+  .score-lbl { font-size: 0.85rem; font-weight: 700; opacity: 0.92; margin-top: 4px; }
+  .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 16px 0; }
+  .stat-box { padding: 14px; border-radius: 16px; text-align: center; font-weight: 800; }
+  .stat-correct { background: #d1fae5; color: #065f46; border: 2px solid #6ee7b7; }
+  .stat-wrong { background: #fee2e2; color: #991b1b; border: 2px solid #fca5a5; }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <!-- HERO HEADER -->
+  <div class="hero-card">
+    <div class="hero-badge">ASESMEN SUMATIF AKHIR SEMESTER GANJIL • KURIKULUM MERDEKA</div>
+    <div class="hero-title">
+      APLIKASI SEDERHANA<br>
+      LATIHAN SOAL ASAS 1<br>
+      SEKOLAH DASAR
+    </div>
+    <div class="hero-sub">Kelas : 1 (I / I) • Bahasa Inggris</div>
+    <div class="hero-year">Tahun Ajaran 2026/2027</div>
+  </div>
+
+  <!-- SCREEN 1: IDENTITAS -->
+  <div id="screen-start" class="card">
+    <h2 style="text-align:center; color:#1d4ed8; margin-bottom:6px; font-size:1.25rem;">Data Peserta Latihan</h2>
+    <p style="text-align:center; color:#64748b; font-size:0.92rem; margin-bottom:16px;">Isi Nama Lengkap dan Kelas sebelum mulai mengerjakan soal.</p>
+
+    <div class="info-pills">
+      <span class="pill">📝 35 Soal (15 PG, 15 Isian, 5 Uraian)</span>
+      <span class="pill">⏱️ Waktu 120 Menit (02:00:00)</span>
+      <span class="pill">🔊 Efek Suara Otomatis</span>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="input-nama">Nama Lengkap :</label>
+      <input type="text" id="input-nama" class="form-input" placeholder="Ketik nama lengkapmu di sini..." autocomplete="off">
+    </div>
+    <div class="form-group">
+      <label class="form-label" for="input-kelas">Kelas :</label>
+      <input type="text" id="input-kelas" class="form-input" value="1 (Satu)" placeholder="Contoh: 1A / 1B" autocomplete="off">
+    </div>
+    <p id="start-error" style="color:#dc2626; font-weight:700; font-size:0.9rem; margin-bottom:12px; display:none;">⚠️ Silakan isi Nama Lengkap dan Kelas terlebih dahulu!</p>
+    <button class="btn btn-primary" onclick="startQuiz()">🚀 Mulai Mengerjakan Soal</button>
+  </div>
+
+  <!-- SCREEN 2: EXAM -->
+  <div id="screen-exam" class="hidden">
+    <div class="top-bar">
+      <div>
+        <div id="disp-student" style="font-weight:800; font-size:0.9rem; color:#0f172a;">Siswa</div>
+        <div id="disp-progress" style="font-size:0.8rem; color:#64748b; font-weight:700;">Dijawab: 0 / 35</div>
+      </div>
+      <div style="display:flex; align-items:center; gap:6px;">
+        <button class="btn btn-outline btn-sm" onclick="toggleMap()">🗺️ Peta Soal</button>
+        <div id="timer-display" class="timer-box">⏱️ 02:00:00</div>
+      </div>
+    </div>
+
+    <!-- Collapsible Question Map -->
+    <div id="question-map-card" class="card hidden" style="padding:14px;">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <strong style="color:#1d4ed8; font-size:0.95rem;">Peta Nomor Soal (1 – 35)</strong>
+        <button class="btn btn-sm btn-outline" onclick="toggleMap()">Tutup ✕</button>
+      </div>
+      <div style="display:flex; gap:12px; flex-wrap:wrap; font-size:0.78rem; margin-top:6px; font-weight:700;">
+        <span style="color:#059669;">■ Benar</span>
+        <span style="color:#dc2626;">■ Salah</span>
+        <span style="color:#64748b;">□ Belum Dijawab</span>
+      </div>
+      <div id="map-grid" class="map-grid"></div>
+    </div>
+
+    <!-- Question Container -->
+    <div id="question-card" class="card"></div>
+  </div>
+
+  <!-- SCREEN 3: RESULT -->
+  <div id="screen-result" class="card hidden">
+    <h2 style="text-align:center; color:#1d4ed8; font-size:1.35rem;">🏆 Hasil Latihan ASAS 1 Bahasa Inggris</h2>
+    <p id="res-identity" style="text-align:center; font-weight:700; color:#475569; margin-top:4px;"></p>
+
+    <div class="score-circle">
+      <div class="score-val" id="res-score">0</div>
+      <div class="score-lbl">NILAI AKHIR</div>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat-box stat-correct">
+        <div style="font-size:1.6rem;" id="res-correct">0</div>
+        <div>Jawaban Benar</div>
+      </div>
+      <div class="stat-box stat-wrong">
+        <div style="font-size:1.6rem;" id="res-wrong">0</div>
+        <div>Jawaban Salah</div>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:10px; margin-top:14px;">
+      <button class="btn btn-primary" onclick="toggleFullReview()">📖 Lihat Pembahasan Lengkap Seluruh Soal</button>
+      <button class="btn btn-outline" onclick="location.reload()">🔄 Ulangi Latihan Dari Awal</button>
+    </div>
+
+    <div id="full-review-container" class="hidden" style="margin-top:20px; border-top:2px dashed #cbd5e1; padding-top:16px;"></div>
+  </div>
+</div>
+
+<!-- BOTTOM NAVIGATION -->
+<div id="bottom-nav" class="bottom-nav hidden">
+  <div class="bottom-nav-inner">
+    <button id="btn-prev" class="btn btn-outline" onclick="prevQuestion()">⬅️ Sebelumnya</button>
+    <button id="btn-finish" class="btn btn-danger" onclick="openConfirmModal()">🏁 Selesai</button>
+    <button id="btn-next" class="btn btn-primary" onclick="nextQuestion()">Berikutnya ➡️</button>
+  </div>
+</div>
+
+<!-- CONFIRMATION MODAL -->
+<div id="confirm-modal" class="modal-backdrop">
+  <div class="modal-box">
+    <div style="font-size:2.6rem; margin-bottom:8px;">🤔</div>
+    <h3 style="color:#0f172a; font-size:1.15rem; line-height:1.4;">Apakah anda yakin akan mengumpulkan jawaban?</h3>
+    <p id="modal-unanswered-info" style="color:#64748b; font-size:0.9rem; margin-top:8px;"></p>
+    <div class="modal-actions">
+      <button class="btn btn-warning" onclick="closeConfirmModal()">Teliti Jawaban Lagi</button>
+      <button class="btn btn-success" onclick="submitQuiz()">Yakin</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// Web Audio API Synthesizer (Tanpa file eksternal)
+const AudioCtx = window.AudioContext || window.webkitAudioContext;
+let audioCtx = null;
+function playSound(isCorrect) {
+  try {
+    if (!audioCtx) audioCtx = new AudioCtx();
+    if (audioCtx.state === 'suspended') audioCtx.resume();
+    const now = audioCtx.currentTime;
+    if (isCorrect) {
+      [523.25, 659.25, 783.99, 1046.50].forEach((freq, idx) => {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(freq, now + idx * 0.08);
+        gain.gain.setValueAtTime(0.22, now + idx * 0.08);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.08 + 0.28);
+        osc.connect(gain); gain.connect(audioCtx.destination);
+        osc.start(now + idx * 0.08); osc.stop(now + idx * 0.08 + 0.29);
+      });
+    } else {
+      [300, 220].forEach((freq, idx) => {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sawtooth';
+        osc.frequency.setValueAtTime(freq, now + idx * 0.16);
+        gain.gain.setValueAtTime(0.18, now + idx * 0.16);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.16 + 0.28);
+        osc.connect(gain); gain.connect(audioCtx.destination);
+        osc.start(now + idx * 0.16); osc.stop(now + idx * 0.16 + 0.29);
+      });
+    }
+  } catch (e) {}
+}
+
+// 35 Soal Presisi Mengikuti Kisi-Kisi ASAS Ganjil Bahasa Inggris Kelas 1 (TA 2026/2027)
+const questions = [
+  // No 1-15: Pilihan Ganda
+  {
+    num: 1, type: 'PG', cognitive: 'L2', topic: 'Salam sapaan',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="170" height="95" viewBox="0 0 170 95">
+          <rect x="0" y="0" width="170" height="95" rx="10" fill="#bae6fd"/>
+          <circle cx="85" cy="65" r="24" fill="#facc15" stroke="#eab308" stroke-width="2"/>
+          <polygon points="10,95 55,48 95,95" fill="#22c55e"/>
+          <polygon points="75,95 120,42 165,95" fill="#16a34a"/>
+          <text x="12" y="22" font-size="11" font-weight="800" fill="#0369a1">06.30 AM (Pagi Hari)</text>
+        </svg>
+        <div class="stimulus-caption">Matahari terbit di pagi hari saat berangkat sekolah</div>
+      </div>`,
+    text: `Look at the picture! It is 06.30 in the morning. When you meet your teacher at school, you say "...."`,
+    options: [
+      `Good morning, Ma'am`,
+      `Good night, Ma'am`,
+      `Good evening, Ma'am`
+    ],
+    answer: 0,
+    explanation: `Pada pagi hari (morning) saat bertemu guru di sekolah, salam sapaan yang tepat dalam Bahasa Inggris adalah <b>"Good morning"</b> (Selamat pagi).`
+  },
+  {
+    num: 2, type: 'PG', cognitive: 'L2', topic: 'Salam perpisahan',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="170" height="95" viewBox="0 0 170 95">
+          <rect x="15" y="18" width="140" height="65" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+          <circle cx="62" cy="46" r="13" fill="#fde047" stroke="#ca8a04" stroke-width="2"/>
+          <path d="M48 75 Q62 60 76 75" fill="#3b82f6"/>
+          <circle cx="110" cy="46" r="13" fill="#fde047" stroke="#ca8a04" stroke-width="2"/>
+          <path d="M96 75 Q110 60 124 75" fill="#ec4899"/>
+          <text x="78" y="34" font-size="16">👋</text>
+        </svg>
+        <div class="stimulus-caption">Dua siswa melambaikan tangan saat pulang sekolah</div>
+      </div>`,
+    text: `Look at the picture! School is over and Rina is going home. She waves her hand to Santi and says "...."`,
+    options: [
+      `Good bye, Santi`,
+      `Good morning, Santi`,
+      `How are you, Santi`
+    ],
+    answer: 0,
+    explanation: `Ketika berpisah saat pulang sekolah, ungkapan salam perpisahan yang tepat adalah <b>"Good bye"</b> (Selamat tinggal).`
+  },
+  {
+    num: 3, type: 'PG', cognitive: 'L3', topic: 'Perkenalan',
+    stimulus: `<div class="dialog-box"><strong>Complete the dialogue!</strong><br><strong>Adi</strong> : "Hello! What is your name?"<br><strong>Bima</strong> : "Hello! .... name is Bima."</div>`,
+    text: `The correct word to complete the dialogue above is "...."`,
+    options: [
+      `My`,
+      `Your`,
+      `You`
+    ],
+    answer: 0,
+    explanation: `Untuk memperkenalkan nama diri sendiri digunakan kata ganti kepemilikan <b>"My"</b> sehingga menjadi kalimat <em>"My name is Bima"</em> (Nama saya Bima).`
+  },
+  {
+    num: 4, type: 'PG', cognitive: 'L3', topic: 'Menanyakan kabar',
+    text: `Siti asks her friend: <em>"How are you?"</em><br>
+    The meaning of <b>"How are you?"</b> in Indonesian is ....`,
+    options: [
+      `Apa kabarmu?`,
+      `Siapa namamu?`,
+      `Berapa umurmu?`
+    ],
+    answer: 0,
+    explanation: `Ungkapan <b>"How are you?"</b> dalam Bahasa Indonesia artinya <b>"Apa kabarmu?"</b> atau <em>"Bagaimana kabarmu?"</em>.`
+  },
+  {
+    num: 5, type: 'PG', cognitive: 'L1', topic: 'Angka 1 - 10',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="210" height="75" viewBox="0 0 210 75">
+          <g transform="translate(15,15)">
+            <circle cx="20" cy="24" r="14" fill="#ef4444"/><path d="M20 10 Q24 3 28 7" stroke="#16a34a" stroke-width="3" fill="none"/>
+          </g>
+          <g transform="translate(60,15)">
+            <circle cx="20" cy="24" r="14" fill="#ef4444"/><path d="M20 10 Q24 3 28 7" stroke="#16a34a" stroke-width="3" fill="none"/>
+          </g>
+          <g transform="translate(105,15)">
+            <circle cx="20" cy="24" r="14" fill="#ef4444"/><path d="M20 10 Q24 3 28 7" stroke="#16a34a" stroke-width="3" fill="none"/>
+          </g>
+          <g transform="translate(150,15)">
+            <circle cx="20" cy="24" r="14" fill="#ef4444"/><path d="M20 10 Q24 3 28 7" stroke="#16a34a" stroke-width="3" fill="none"/>
+          </g>
+        </svg>
+        <div class="stimulus-caption">Count the apples!</div>
+      </div>`,
+    text: `How many apples are there in the picture? There are .... apples.`,
+    options: [
+      `four`,
+      `three`,
+      `five`
+    ],
+    answer: 0,
+    explanation: `Pada gambar terdapat <b>4</b> buah apel. Angka 4 dalam Bahasa Inggris adalah <b>four</b>.`
+  },
+  {
+    num: 6, type: 'PG', cognitive: 'L1', topic: 'Angka 1 - 10',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="120" height="80" viewBox="0 0 120 80">
+          <rect x="20" y="10" width="80" height="60" rx="14" fill="#2563eb"/>
+          <text x="60" y="54" text-anchor="middle" font-size="42" font-weight="900" fill="#fde047">7</text>
+        </svg>
+      </div>`,
+    text: `Look at the number card! What number is it? It is number "...."`,
+    options: [
+      `seven`,
+      `six`,
+      `eight`
+    ],
+    answer: 0,
+    explanation: `Kartu angka di atas menunjukkan angka <b>7</b>. Dalam Bahasa Inggris angka 7 disebut <b>seven</b>.`
+  },
+  {
+    num: 7, type: 'PG', cognitive: 'L2', topic: 'Angka 1 - 10',
+    stimulus: `<div class="dialog-box"><strong>Read the dialogue!</strong><br><strong>Dina</strong> : "How many pencils do you have, Edo?"<br><strong>Edo</strong> : "I have .... pencils." (5)</div>`,
+    text: `The correct English word for the number <b>5</b> in the dialogue is "...."`,
+    options: [
+      `five`,
+      `four`,
+      `nine`
+    ],
+    answer: 0,
+    explanation: `Angka <b>5</b> dalam Bahasa Inggris adalah <b>five</b>.`
+  },
+  {
+    num: 8, type: 'PG', cognitive: 'L2', topic: 'Benda yang ada di kelas',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="160" height="90" viewBox="0 0 160 90">
+          <rect x="25" y="18" width="110" height="54" rx="6" fill="#15803d" stroke="#78350f" stroke-width="5"/>
+          <text x="80" y="50" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">A B C 1 2 3</text>
+        </svg>
+      </div>`,
+    text: `Look at the picture! What object in the classroom is it? It is a "...."`,
+    options: [
+      `blackboard`,
+      `chair`,
+      `table`
+    ],
+    answer: 0,
+    explanation: `Gambar tersebut adalah papan tulis di kelas, dalam Bahasa Inggris disebut <b>blackboard</b>.`
+  },
+  {
+    num: 9, type: 'PG', cognitive: 'L2', topic: 'Benda yang ada di kelas',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="140" height="95" viewBox="0 0 140 95">
+          <rect x="46" y="14" width="48" height="36" rx="4" fill="#d97706" stroke="#78350f" stroke-width="2.5"/>
+          <rect x="42" y="48" width="56" height="10" rx="3" fill="#b45309" stroke="#78350f" stroke-width="2"/>
+          <line x1="48" y1="58" x2="48" y2="84" stroke="#78350f" stroke-width="5"/>
+          <line x1="92" y1="58" x2="92" y2="84" stroke="#78350f" stroke-width="5"/>
+        </svg>
+      </div>`,
+    text: `Look at the picture! We sit on it in the classroom. What is it? It is a "...."`,
+    options: [
+      `chair`,
+      `book`,
+      `bag`
+    ],
+    answer: 0,
+    explanation: `Benda untuk duduk di dalam kelas pada gambar tersebut adalah kursi, dalam Bahasa Inggris disebut <b>chair</b>.`
+  },
+  {
+    num: 10, type: 'PG', cognitive: 'L2', topic: 'Berbagai nama warna',
+    stimulus: `<div class="dialog-box"><strong>Read the dialogue!</strong><br><strong>Lani</strong> : "What color is the ripe banana?"<br><strong>Udin</strong> : "It is ...."</div>`,
+    text: `The correct color to complete Udin's answer is "...."`,
+    options: [
+      `yellow`,
+      `blue`,
+      `purple`
+    ],
+    answer: 0,
+    explanation: `Pisang yang sudah matang (ripe banana) berwarna kuning. Warna kuning dalam Bahasa Inggris adalah <b>yellow</b>.`
+  },
+  {
+    num: 11, type: 'PG', cognitive: 'L3', topic: 'Berbagai nama warna',
+    text: `Arrange these jumbled letters into a correct color word!<br>
+    <div class="jumbled-box">E - R - G - N - E</div>`,
+    options: [
+      `GREEN`,
+      `ORANGE`,
+      `GREY`
+    ],
+    answer: 0,
+    explanation: `Susunan huruf acak <b>E - R - G - N - E</b> membentuk nama warna <b>GREEN</b> (hijau).`
+  },
+  {
+    num: 12, type: 'PG', cognitive: 'L3', topic: 'Berbagai nama warna',
+    stimulus: `<div class="dialog-box"><strong>Read the dialogue!</strong><br><strong>Beni</strong> : "Look at the sky! The sky is very bright today."<br><strong>Siti</strong> : "Yes, the color of the sky is <b>blue</b>."</div>`,
+    text: `Based on the dialogue, what is the color of the sky? It is ....`,
+    options: [
+      `blue`,
+      `red`,
+      `black`
+    ],
+    answer: 0,
+    explanation: `Berdasarkan percakapan Siti (<em>"the color of the sky is blue"</em>), warna langit tersebut adalah <b>blue</b> (biru).`
+  },
+  {
+    num: 13, type: 'PG', cognitive: 'L2', topic: 'Berbagai nama warna',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="130" height="85" viewBox="0 0 130 85">
+          <rect x="25" y="14" width="80" height="56" rx="12" fill="#ef4444" stroke="#991b1b" stroke-width="3"/>
+        </svg>
+        <div class="stimulus-caption">Color Card</div>
+      </div>`,
+    text: `Look at the color card! What color is it? It is "...."`,
+    options: [
+      `red`,
+      `green`,
+      `white`
+    ],
+    answer: 0,
+    explanation: `Kartu warna di atas berwarna merah. Dalam Bahasa Inggris warna merah adalah <b>red</b>.`
+  },
+  {
+    num: 14, type: 'PG', cognitive: 'L2', topic: 'Berbagai bentuk',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="130" height="90" viewBox="0 0 130 90">
+          <circle cx="65" cy="45" r="32" fill="#f97316" stroke="#9a3412" stroke-width="3"/>
+          <path d="M33 45 Q65 25 97 45" stroke="#7c2d12" stroke-width="2" fill="none"/>
+          <path d="M33 45 Q65 65 97 45" stroke="#7c2d12" stroke-width="2" fill="none"/>
+        </svg>
+        <div class="stimulus-caption">Ball</div>
+      </div>`,
+    text: `Look at the picture! What is the shape of the ball? It is a "...."`,
+    options: [
+      `circle`,
+      `triangle`,
+      `square`
+    ],
+    answer: 0,
+    explanation: `Bola berbentuk lingkaran/bulat. Bentuk lingkaran dalam Bahasa Inggris disebut <b>circle</b>.`
+  },
+  {
+    num: 15, type: 'PG', cognitive: 'L2', topic: 'Berbagai bentuk',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="130" height="90" viewBox="0 0 130 90">
+          <polygon points="65,14 25,76 105,76" fill="#facc15" stroke="#a16207" stroke-width="3"/>
+        </svg>
+        <div class="stimulus-caption">Shape Card</div>
+      </div>`,
+    text: `Look at the picture! It has three sides. What shape is it? It is a "...."`,
+    options: [
+      `triangle`,
+      `rectangle`,
+      `circle`
+    ],
+    answer: 0,
+    explanation: `Bangun datar yang memiliki tiga sisi pada gambar tersebut adalah segitiga, dalam Bahasa Inggris disebut <b>triangle</b>.`
+  },
+
+  // No 16-30: Isian Singkat
+  {
+    num: 16, type: 'Isian', cognitive: 'L3', topic: 'Menanyakan kabar',
+    stimulus: `<div class="dialog-box"><strong>Complete the dialogue!</strong><br><strong>Rani</strong> : "Hello, Edo. .... are you?"<br><strong>Edo</strong> : "I am fine, thank you."</div>`,
+    text: `The correct English word to complete Rani's question is ....`,
+    fields: [{ label: 'Kata tanya untuk menanyakan kabar (How):', accepted: ['how'] }],
+    explanation: `Kalimat lengkap untuk menanyakan kabar adalah <b>"How are you?"</b>, sehingga kata yang tepat adalah <b>How</b>.`
+  },
+  {
+    num: 17, type: 'Isian', cognitive: 'L3', topic: 'Penggunaan sapaan dalam Bahasa Inggris',
+    stimulus: `<div class="dialog-box"><strong>Read the dialogue!</strong><br><strong>Teacher</strong> : "Good afternoon, students!"<br><strong>Students</strong> : "Good ...., Sir!"</div>`,
+    text: `Complete the students' greeting! The correct word is ....`,
+    fields: [{ label: 'Lengkapi sapaan selamat siang/sore (afternoon):', accepted: ['afternoon', 'good afternoon'] }],
+    explanation: `Jika guru menyapa <em>"Good afternoon"</em>, maka siswa membalas dengan <b>"Good afternoon"</b> (kata yang melengkapi adalah <b>afternoon</b>).`
+  },
+  {
+    num: 18, type: 'Isian', cognitive: 'L2', topic: 'Angka 1 - 10',
+    text: `Look at the number sequence below!<br>
+    <div class="jumbled-box">one — two — three — four — ....</div>
+    Write the next number in English!`,
+    fields: [{ label: 'Angka selanjutnya dalam Bahasa Inggris (five):', accepted: ['five'] }],
+    explanation: `Urutan angka 1, 2, 3, 4, 5 dalam Bahasa Inggris adalah <em>one, two, three, four, <b>five</b></em>.`
+  },
+  {
+    num: 19, type: 'Isian', cognitive: 'L3', topic: 'Angka 1 - 10',
+    text: `Calculate the sum below and write the answer in English!<br>
+    <div class="jumbled-box">3 + 5 = ....</div>`,
+    fields: [{ label: 'Hasil penjumlahan dalam Bahasa Inggris (eight):', accepted: ['eight'] }],
+    explanation: `3 + 5 = 8. Angka 8 dalam Bahasa Inggris ditulis <b>eight</b>.`
+  },
+  {
+    num: 20, type: 'Isian', cognitive: 'L1', topic: 'Angka 1 - 10',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="240" height="65" viewBox="0 0 240 65">
+          <polygon points="22,10 26,22 38,22 28,30 32,42 22,34 12,42 16,30 6,22 18,22" fill="#facc15" stroke="#ca8a04" stroke-width="1.5"/>
+          <polygon points="60,10 64,22 76,22 66,30 70,42 60,34 50,42 54,30 44,22 56,22" fill="#facc15" stroke="#ca8a04" stroke-width="1.5"/>
+          <polygon points="98,10 102,22 114,22 104,30 108,42 98,34 88,42 92,30 82,22 94,22" fill="#facc15" stroke="#ca8a04" stroke-width="1.5"/>
+          <polygon points="136,10 140,22 152,22 142,30 146,42 136,34 126,42 130,30 120,22 132,22" fill="#facc15" stroke="#ca8a04" stroke-width="1.5"/>
+          <polygon points="174,10 178,22 190,22 180,30 184,42 174,34 164,42 168,30 158,22 170,22" fill="#facc15" stroke="#ca8a04" stroke-width="1.5"/>
+          <polygon points="212,10 216,22 228,22 218,30 222,42 212,34 202,42 206,30 196,22 208,22" fill="#facc15" stroke="#ca8a04" stroke-width="1.5"/>
+        </svg>
+        <div class="stimulus-caption">Count the stars!</div>
+      </div>`,
+    text: `Count the stars in the picture! Write the number in English!`,
+    fields: [{ label: 'Jumlah bintang dalam Bahasa Inggris (six):', accepted: ['six'] }],
+    explanation: `Terdapat <b>6</b> gambar bintang. Angka 6 dalam Bahasa Inggris adalah <b>six</b>.`
+  },
+  {
+    num: 21, type: 'Isian', cognitive: 'L2', topic: 'Benda – benda di kelas',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="150" height="85" viewBox="0 0 150 85">
+          <rect x="45" y="16" width="60" height="52" rx="4" fill="#3b82f6" stroke="#1e40af" stroke-width="2.5"/>
+          <rect x="52" y="22" width="46" height="40" fill="#ffffff"/>
+          <line x1="60" y1="32" x2="90" y2="32" stroke="#94a3b8" stroke-width="2"/>
+          <line x1="60" y1="42" x2="90" y2="42" stroke="#94a3b8" stroke-width="2"/>
+          <line x1="60" y1="52" x2="80" y2="52" stroke="#94a3b8" stroke-width="2"/>
+        </svg>
+      </div>`,
+    text: `Look at the picture! We read it every day. In English, it is a ....`,
+    fields: [{ label: 'Nama benda dalam Bahasa Inggris (book):', accepted: ['book', 'a book'] }],
+    explanation: `Gambar tersebut adalah buku, dalam Bahasa Inggris disebut <b>book</b>.`
+  },
+  {
+    num: 22, type: 'Isian', cognitive: 'L1', topic: 'Benda – benda di kelas',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="160" height="75" viewBox="0 0 160 75">
+          <rect x="25" y="30" width="90" height="14" fill="#facc15" stroke="#ca8a04" stroke-width="2"/>
+          <polygon points="115,30 135,37 115,44" fill="#fed7aa" stroke="#ca8a04" stroke-width="1.5"/>
+          <polygon points="129,35 135,37 129,39" fill="#1e293b"/>
+          <rect x="15" y="30" width="10" height="14" rx="2" fill="#f43f5e"/>
+        </svg>
+      </div>`,
+    text: `Look at the picture and complete the missing letters!<br>
+    <div class="jumbled-box">P - _ - N - C - _ - L</div>
+    Write the complete English word!`,
+    fields: [{ label: 'Tulis kata benda secara utuh (pencil):', accepted: ['pencil'] }],
+    explanation: `Huruf yang hilang adalah <b>E</b> dan <b>I</b> sehingga membentuk kata <b>pencil</b> (pensil).`
+  },
+  {
+    num: 23, type: 'Isian', cognitive: 'L2', topic: 'Benda – benda di kelas',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="140" height="90" viewBox="0 0 140 90">
+          <rect x="44" y="24" width="52" height="54" rx="12" fill="#ef4444" stroke="#991b1b" stroke-width="2.5"/>
+          <path d="M56 24 Q70 8 84 24" stroke="#1e293b" stroke-width="4" fill="none"/>
+          <rect x="54" y="44" width="32" height="22" rx="4" fill="#fca5a5"/>
+        </svg>
+      </div>`,
+    text: `Look at the picture! Students carry books to school using it. In English, it is a ....`,
+    fields: [{ label: 'Nama benda dalam Bahasa Inggris (bag):', accepted: ['bag', 'a bag', 'school bag'] }],
+    explanation: `Tas sekolah dalam Bahasa Inggris disebut <b>bag</b>.`
+  },
+  {
+    num: 24, type: 'Isian', cognitive: 'L2', topic: 'Berbagai warna',
+    text: `Milk and cotton have the same color. In English, the color is ....`,
+    fields: [{ label: 'Warna susu dan kapas dalam Bahasa Inggris (white):', accepted: ['white'] }],
+    explanation: `Susu dan kapas berwarna putih. Warna putih dalam Bahasa Inggris adalah <b>white</b>.`
+  },
+  {
+    num: 25, type: 'Isian', cognitive: 'L1', topic: 'Berbagai warna',
+    text: `A rainbow has seven beautiful colors: red, orange, yellow, green, blue, indigo, and violet. Write <b>one</b> color of the rainbow in English!`,
+    fields: [{ label: 'Tulis 1 warna pelangi dalam Bahasa Inggris (misal: red / blue / yellow):', accepted: ['red', 'orange', 'yellow', 'green', 'blue', 'indigo', 'violet', 'purple'] }],
+    explanation: `Warna-warna pelangi dalam Bahasa Inggris antara lain <b>red</b> (merah), <b>orange</b> (jingga), <b>yellow</b> (kuning), <b>green</b> (hijau), <b>blue</b> (biru), <b>indigo</b> (nila), dan <b>violet</b> (ungu).`
+  },
+  {
+    num: 26, type: 'Isian', cognitive: 'L3', topic: 'Berbagai warna',
+    text: `Arrange these jumbled letters into a correct English color name!<br>
+    <div class="jumbled-box">K - C - L - A - B</div>`,
+    fields: [{ label: 'Susun menjadi nama warna yang benar (black):', accepted: ['black'] }],
+    explanation: `Huruf acak <b>K - C - L - A - B</b> disusun menjadi nama warna <b>black</b> (hitam).`
+  },
+  {
+    num: 27, type: 'Isian', cognitive: 'L2', topic: 'Berbagai warna',
+    stimulus: `<div class="dialog-box"><strong>Read the short text!</strong><br><em>"My name is Tono. I have a new bicycle. My bicycle is <b>green</b>. I like it very much."</em></div>`,
+    text: `Based on the text above, what color is Tono's bicycle? It is ....`,
+    fields: [{ label: 'Warna sepeda Tono sesuai teks (green):', accepted: ['green'] }],
+    explanation: `Dalam teks tertulis <em>"My bicycle is <b>green</b>"</em>, jadi warna sepeda Tono adalah <b>green</b> (hijau).`
+  },
+  {
+    num: 28, type: 'Isian', cognitive: 'L2', topic: 'Berbagai bentuk',
+    stimulus: `<div class="dialog-box"><strong>Read the short text!</strong><br><em>"Look at the clock on the wall. The shape of the wall clock is a <b>circle</b>."</em></div>`,
+    text: `Based on the text above, what is the shape of the wall clock? It is a ....`,
+    fields: [{ label: 'Bentuk jam dinding sesuai teks (circle):', accepted: ['circle'] }],
+    explanation: `Berdasarkan teks (<em>"The shape of the wall clock is a <b>circle</b>"</em>), bentuk jam dinding adalah <b>circle</b> (lingkaran).`
+  },
+  {
+    num: 29, type: 'Isian', cognitive: 'L2', topic: 'Berbagai bentuk',
+    stimulus: `<div class="dialog-box"><strong>Read the short text!</strong><br><em>"This is a door in our classroom. A door has four sides: two long sides and two short sides. Its shape is a <b>rectangle</b>."</em></div>`,
+    text: `Based on the text, the shape of the classroom door in English is ....`,
+    fields: [{ label: 'Bentuk pintu sesuai teks (rectangle):', accepted: ['rectangle'] }],
+    explanation: `Pintu kelas berbentuk persegi panjang, dalam Bahasa Inggris disebut <b>rectangle</b>.`
+  },
+  {
+    num: 30, type: 'Isian', cognitive: 'L2', topic: 'Berbagai bentuk',
+    stimulus: `<div class="dialog-box"><strong>Read the short text!</strong><br><em>"Sinta has a handkerchief. It has four equal sides. The shape of Sinta's handkerchief is a <b>square</b>."</em></div>`,
+    text: `Based on the text, the shape of Sinta's handkerchief in English is ....`,
+    fields: [{ label: 'Bentuk sapu tangan sesuai teks (square):', accepted: ['square'] }],
+    explanation: `Sapu tangan Sinta memiliki empat sisi sama panjang (persegi), dalam Bahasa Inggris disebut <b>square</b>.`
+  },
+
+  // No 31-35: Uraian
+  {
+    num: 31, type: 'Uraian', cognitive: 'L3', topic: 'Sapaan',
+    text: `Susunlah kata-kata acak di bawah ini menjadi kalimat sapaan dan salam perpisahan Bahasa Inggris yang benar!<br>
+    <div class="jumbled-box">a. morning – Budi – Good<br>b. you – later – See</div>`,
+    fields: [
+      { label: 'a. Kalimat sapaan yang benar (Good morning, Budi):', accepted: ['good morning budi', 'good morning, budi', 'good morning budi.', 'good morning, budi!'] },
+      { label: 'b. Kalimat perpisahan yang benar (See you later):', accepted: ['see you later', 'see you later.', 'see you later!'] }
+    ],
+    explanation: `a. Susunan kalimat sapaan yang benar adalah <b>"Good morning, Budi"</b> (Selamat pagi, Budi).<br>b. Susunan kalimat perpisahan yang benar adalah <b>"See you later"</b> (Sampai jumpa nanti).`
+  },
+  {
+    num: 32, type: 'Uraian', cognitive: 'L2', topic: 'Berbagai warna',
+    text: `Lampu rambu-rambu lalu lintas (<em>traffic light</em>) memiliki 3 warna. Tuliskan ketiga warna lampu lalu lintas tersebut dalam Bahasa Inggris!`,
+    fields: [
+      { label: '1. Warna lampu pertama (merah = red):', accepted: ['red'] },
+      { label: '2. Warna lampu kedua (kuning = yellow):', accepted: ['yellow'] },
+      { label: '3. Warna lampu ketiga (hijau = green):', accepted: ['green'] }
+    ],
+    explanation: `Tiga warna pada lampu rambu-rambu lalu lintas dalam Bahasa Inggris adalah: <b>1. Red</b> (merah), <b>2. Yellow</b> (kuning), dan <b>3. Green</b> (hijau).`
+  },
+  {
+    num: 33, type: 'Uraian', cognitive: 'L2', topic: 'Berbagai bentuk',
+    stimulus: `
+      <div class="stimulus-box" style="display:flex; justify-content:space-around; flex-wrap:wrap; gap:12px;">
+        <div>
+          <svg width="95" height="80" viewBox="0 0 95 80">
+            <rect x="22" y="15" width="50" height="50" fill="#3b82f6" stroke="#1e3a8a" stroke-width="2.5"/>
+          </svg>
+          <div style="font-size:0.82rem; font-weight:800;">Picture A</div>
+        </div>
+        <div>
+          <svg width="95" height="80" viewBox="0 0 95 80">
+            <polygon points="47,12 56,31 77,34 62,49 65,70 47,60 29,70 32,49 17,34 38,31" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+          </svg>
+          <div style="font-size:0.82rem; font-weight:800;">Picture B</div>
+        </div>
+      </div>`,
+    text: `Look at Picture A and Picture B! Write the name of each shape in English!`,
+    fields: [
+      { label: 'a. Shape of Picture A (persegi = square):', accepted: ['square'] },
+      { label: 'b. Shape of Picture B (bintang = star):', accepted: ['star'] }
+    ],
+    explanation: `a. Gambar A berbentuk persegi, dalam Bahasa Inggris disebut <b>square</b>.<br>b. Gambar B berbentuk bintang, dalam Bahasa Inggris disebut <b>star</b>.`
+  },
+  {
+    num: 34, type: 'Uraian', cognitive: 'L1', topic: 'Benda – benda di dalam kelas',
+    text: `Sebutkan <b>3 (tiga)</b> nama benda yang biasa ada di dalam tas sekolahmu dalam Bahasa Inggris! (Contoh: <em>book, pencil, eraser, ruler, pen</em>)`,
+    fields: [
+      { label: '1. Benda pertama dalam Bahasa Inggris:', accepted: ['book', 'pencil', 'pen', 'eraser', 'ruler', 'crayon', 'sharpener', 'pencil case', 'notebook'] },
+      { label: '2. Benda kedua dalam Bahasa Inggris:', accepted: ['book', 'pencil', 'pen', 'eraser', 'ruler', 'crayon', 'sharpener', 'pencil case', 'notebook'] },
+      { label: '3. Benda ketiga dalam Bahasa Inggris:', accepted: ['book', 'pencil', 'pen', 'eraser', 'ruler', 'crayon', 'sharpener', 'pencil case', 'notebook'] }
+    ],
+    explanation: `Contoh tiga benda di dalam tas sekolah dalam Bahasa Inggris antara lain: <b>book</b> (buku), <b>pencil</b> (pensil), <b>eraser</b> (penghapus), <b>ruler</b> (penggaris), dan <b>pen</b> (pulpen).`
+  },
+  {
+    num: 35, type: 'Uraian', cognitive: 'L2', topic: 'Angka 1 - 10',
+    text: `Tuliskan angka-angka di bawah ini ke dalam Bahasa Inggris dengan benar!<br>
+    <div class="jumbled-box">a. Tiga &nbsp;&nbsp;|&nbsp;&nbsp; b. Tujuh &nbsp;&nbsp;|&nbsp;&nbsp; c. Sepuluh</div>`,
+    fields: [
+      { label: 'a. Tiga dalam Bahasa Inggris (three):', accepted: ['three'] },
+      { label: 'b. Tujuh dalam Bahasa Inggris (seven):', accepted: ['seven'] },
+      { label: 'c. Sepuluh dalam Bahasa Inggris (ten):', accepted: ['ten'] }
+    ],
+    explanation: `a. Tiga = <b>three</b><br>b. Tujuh = <b>seven</b><br>c. Sepuluh = <b>ten</b>`
+  }
+];
+
+let state = {
+  nama: '',
+  kelas: '',
+  currentIdx: 0,
+  answers: {},
+  evaluated: {},
+  timeLeft: 120 * 60, // 120 menit = 02:00:00
+  timerId: null
+};
+
+function startQuiz() {
+  const nama = document.getElementById('input-nama').value.trim();
+  const kelas = document.getElementById('input-kelas').value.trim();
+  if (!nama || !kelas) {
+    document.getElementById('start-error').style.display = 'block';
+    return;
+  }
+  state.nama = nama;
+  state.kelas = kelas;
+  document.getElementById('screen-start').classList.add('hidden');
+  document.getElementById('screen-exam').classList.remove('hidden');
+  document.getElementById('bottom-nav').classList.remove('hidden');
+  document.getElementById('disp-student').textContent = `${nama} • Kelas ${kelas}`;
+  buildMap();
+  renderQuestion();
+  startTimer();
+}
+
+function startTimer() {
+  updateTimerUI();
+  state.timerId = setInterval(() => {
+    state.timeLeft--;
+    updateTimerUI();
+    if (state.timeLeft <= 0) {
+      clearInterval(state.timerId);
+      submitQuiz();
+    }
+  }, 1000);
+}
+
+function updateTimerUI() {
+  const h = Math.floor(state.timeLeft / 3600);
+  const m = Math.floor((state.timeLeft % 3600) / 60);
+  const s = state.timeLeft % 60;
+  const el = document.getElementById('timer-display');
+  el.textContent = `⏱️ ${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+  if (state.timeLeft <= 300) el.classList.add('urgent');
+}
+
+function buildMap() {
+  const grid = document.getElementById('map-grid');
+  grid.innerHTML = questions.map((q, idx) => {
+    let cls = 'map-btn';
+    if (idx === state.currentIdx) cls += ' active';
+    if (state.evaluated[idx] === true) cls += ' answered-correct';
+    else if (state.evaluated[idx] === false) cls += ' answered-wrong';
+    return `<button class="${cls}" onclick="goToQuestion(${idx})">${q.num}</button>`;
+  }).join('');
+  const answeredCount = Object.keys(state.evaluated).length;
+  document.getElementById('disp-progress').textContent = `Dijawab: ${answeredCount} / ${questions.length}`;
+}
+
+function toggleMap() {
+  document.getElementById('question-map-card').classList.toggle('hidden');
+}
+
+function goToQuestion(idx) {
+  state.currentIdx = idx;
+  renderQuestion();
+  buildMap();
+}
+
+function prevQuestion() {
+  if (state.currentIdx > 0) goToQuestion(state.currentIdx - 1);
+}
+
+function nextQuestion() {
+  if (state.currentIdx < questions.length - 1) goToQuestion(state.currentIdx + 1);
+}
+
+function renderQuestion() {
+  const idx = state.currentIdx;
+  const q = questions[idx];
+  const card = document.getElementById('question-card');
+  const isEvaluated = idx in state.evaluated;
+  const isCorrect = state.evaluated[idx];
+
+  const typeLabel = q.type === 'PG' ? 'Pilihan Ganda' :
+                    q.type === 'Isian' ? 'Isian Singkat' : 'Uraian';
+
+  let bodyHTML = `
+    <div class="q-header">
+      <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
+        <span class="q-num-badge">Soal No. ${q.num}</span>
+        <span class="q-type-badge">${typeLabel}</span>
+      </div>
+      <span class="q-cog-badge">${q.topic} • ${q.cognitive}</span>
+    </div>
+  `;
+
+  if (q.stimulus) {
+    bodyHTML += q.stimulus;
+  }
+
+  bodyHTML += `<div class="q-text">${q.text}</div>`;
+
+  if (q.type === 'PG') {
+    const letters = ['A', 'B', 'C'];
+    const userAns = state.answers[idx];
+    bodyHTML += `<div class="options-list">`;
+    q.options.forEach((opt, oIdx) => {
+      let cls = 'option-item';
+      if (userAns === oIdx) cls += ' selected';
+      if (isEvaluated) {
+        if (oIdx === q.answer) cls += ' correct-opt';
+        else if (userAns === oIdx && oIdx !== q.answer) cls += ' wrong-opt';
+      }
+      bodyHTML += `
+        <div class="${cls}" onclick="selectPG(${idx}, ${oIdx})">
+          <div class="opt-marker">${letters[oIdx]}</div>
+          <div class="opt-label-text">${opt}</div>
+        </div>`;
+    });
+    bodyHTML += `</div>`;
+  } else {
+    const savedVals = state.answers[idx] || q.fields.map(() => '');
+    bodyHTML += `<div class="input-boxes-wrap">`;
+    q.fields.forEach((f, fIdx) => {
+      if (q.type === 'Uraian') {
+        bodyHTML += `
+          <div class="sub-input-group">
+            <label class="sub-input-label">${f.label}</label>
+            <textarea class="answer-textarea" oninput="saveTextInput(${idx}, ${fIdx}, this.value)" placeholder="Ketik jawabanmu di sini...">${savedVals[fIdx] || ''}</textarea>
+          </div>`;
+      } else {
+        bodyHTML += `
+          <div class="sub-input-group">
+            <label class="sub-input-label">${f.label}</label>
+            <input type="text" class="answer-input" value="${savedVals[fIdx] || ''}" oninput="saveTextInput(${idx}, ${fIdx}, this.value)" placeholder="Ketik jawaban singkat di sini...">
+          </div>`;
+      }
+    });
+    bodyHTML += `</div>`;
+    bodyHTML += `<button class="btn btn-success" style="margin-top:12px; width:100%;" onclick="checkTextAnswer(${idx})">✔️ Cek Jawaban</button>`;
+  }
+
+  if (isEvaluated) {
+    bodyHTML += `
+      <div class="feedback-box ${isCorrect ? 'feedback-correct' : 'feedback-wrong'}">
+        <div class="feedback-title">${isCorrect ? '✅ JAWABAN BENAR' : '❌ JAWABAN SALAH'}</div>
+        <div class="feedback-exp"><strong>Pembahasan:</strong><br>${q.explanation}</div>
+      </div>`;
+  }
+
+  card.innerHTML = bodyHTML;
+  document.getElementById('btn-prev').disabled = idx === 0;
+  document.getElementById('btn-prev').style.opacity = idx === 0 ? '0.5' : '1';
+  document.getElementById('btn-next').disabled = idx === questions.length - 1;
+  document.getElementById('btn-next').style.opacity = idx === questions.length - 1 ? '0.5' : '1';
+}
+
+function selectPG(qIdx, oIdx) {
+  state.answers[qIdx] = oIdx;
+  const isCorrect = oIdx === questions[qIdx].answer;
+  state.evaluated[qIdx] = isCorrect;
+  playSound(isCorrect);
+  renderQuestion();
+  buildMap();
+}
+
+function saveTextInput(qIdx, fIdx, val) {
+  if (!state.answers[qIdx]) state.answers[qIdx] = questions[qIdx].fields.map(() => '');
+  state.answers[qIdx][fIdx] = val;
+}
+
+function normalizeStr(s) {
+  return String(s || '').toLowerCase().trim()
+    .replace(/[.!?,"'()]/g, '')
+    .replace(/\s+/g, ' ');
+}
+
+function checkTextAnswer(qIdx) {
+  const q = questions[qIdx];
+  const vals = state.answers[qIdx] || [];
+  if (vals.some(v => !v || !v.trim())) {
+    alert('Silakan lengkapi semua kotak jawaban terlebih dahulu!');
+    return;
+  }
+
+  const normalizedVals = vals.map(v => normalizeStr(v));
+  // Khusus soal 34 yang meminta 3 benda berbeda
+  if (q.num === 34) {
+    const uniqueSet = new Set(normalizedVals);
+    if (uniqueSet.size < 3) {
+      alert('Ketiga nama benda harus berbeda! Silakan isi 3 benda yang berbeda.');
+      return;
+    }
+  }
+
+  const isCorrect = q.fields.every((f, i) => {
+    const userVal = normalizedVals[i];
+    return f.accepted.some(acc => normalizeStr(acc) === userVal);
+  });
+
+  state.evaluated[qIdx] = isCorrect;
+  playSound(isCorrect);
+  renderQuestion();
+  buildMap();
+}
+
+function openConfirmModal() {
+  const answered = Object.keys(state.evaluated).length;
+  const remaining = questions.length - answered;
+  document.getElementById('modal-unanswered-info').textContent =
+    remaining > 0 ? `Masih ada ${remaining} soal yang belum diperiksa/dijawab.` : `Semua 35 soal sudah dikerjakan!`;
+  document.getElementById('confirm-modal').classList.add('show');
+}
+
+function closeConfirmModal() {
+  document.getElementById('confirm-modal').classList.remove('show');
+}
+
+function submitQuiz() {
+  closeConfirmModal();
+  if (state.timerId) clearInterval(state.timerId);
+
+  let correctCount = 0;
+  questions.forEach((q, idx) => {
+    if (state.evaluated[idx] === true) correctCount++;
+  });
+  const wrongCount = questions.length - correctCount;
+  const score = Math.round((correctCount / questions.length) * 100);
+
+  document.getElementById('screen-exam').classList.add('hidden');
+  document.getElementById('bottom-nav').classList.add('hidden');
+  document.getElementById('screen-result').classList.remove('hidden');
+
+  document.getElementById('res-identity').textContent = `${state.nama} • Kelas ${state.kelas}`;
+  document.getElementById('res-score').textContent = score;
+  document.getElementById('res-correct').textContent = correctCount;
+  document.getElementById('res-wrong').textContent = wrongCount;
+}
+
+function toggleFullReview() {
+  const cont = document.getElementById('full-review-container');
+  cont.classList.toggle('hidden');
+  if (!cont.classList.contains('hidden') && !cont.innerHTML) {
+    cont.innerHTML = `<h3 style="color:#1d4ed8; margin-bottom:12px;">Pembahasan Lengkap 35 Soal</h3>` +
+      questions.map((q, idx) => {
+        const ok = state.evaluated[idx] === true;
+        return `
+          <div style="border:2px solid ${ok ? '#6ee7b7' : '#fca5a5'}; background:${ok ? '#f0fdf4' : '#fef2f2'}; border-radius:14px; padding:12px; margin-bottom:12px;">
+            <div style="font-weight:800; color:${ok ? '#065f46' : '#991b1b'}; margin-bottom:4px;">
+              No. ${q.num} (${q.type} • ${q.topic} • ${q.cognitive}) — ${ok ? '✅ BENAR' : '❌ SALAH / BELUM DIJAWAB'}
+            </div>
+            ${q.stimulus ? `<div style="margin-top:6px;">${q.stimulus}</div>` : ''}
+            <div style="font-size:0.95rem; font-weight:600; margin:6px 0;">${q.text}</div>
+            <div style="font-size:0.92rem; background:#fff; padding:9px 11px; border-radius:10px; border:1px solid #e2e8f0;">
+              <strong>Pembahasan:</strong><br>${q.explanation}
+            </div>
+          </div>`;
+      }).join('');
+  }
+}
+</script>
+</body>
+</html>
